@@ -1,0 +1,22 @@
+{
+  "name": "kaunghtutpaing.com",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "echo \"Static site - nothing to build. public/ is deployed as-is.\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yohohoho6/kaunghtutpaing.com.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Yohohoho6/kaunghtutpaing.com/issues"
+  },
+  "homepage": "https://github.com/Yohohoho6/kaunghtutpaing.com#readme"
+}
