@@ -4,7 +4,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Full Stack Developer Portfolio</title>
+  <title>Kaung Htut Paing | Full Stack Web Developer Portfolio</title>
+  <meta name="description"
+    content="Kaung Htut Paing is a Full Stack Web Developer in Myanmar building responsive websites and mobile apps with React, JavaScript, Laravel and Flutter. View projects, experience and skills.">
+  <link rel="canonical" href="https://kaunghtutpaing.com/">
+
+  <!-- Open Graph / Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kaung Htut Paing - Full Stack Web Developer Portfolio">
+  <meta property="og:title" content="Kaung Htut Paing | Full Stack Web Developer Portfolio">
+  <meta property="og:description"
+    content="Kaung Htut Paing - Full Stack Web Developer in Myanmar building responsive websites and mobile apps with React, JavaScript, Laravel and Flutter.">
+  <meta property="og:url" content="https://kaunghtutpaing.com/">
+  <meta property="og:image" content="https://kaunghtutpaing.com/image/khp_profile.png">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Kaung Htut Paing | Full Stack Web Developer Portfolio">
+  <meta name="twitter:description"
+    content="Kaung Htut Paing - Full Stack Web Developer in Myanmar building responsive websites and mobile apps with React, JavaScript, Laravel and Flutter.">
+  <meta name="twitter:image" content="https://kaunghtutpaing.com/image/khp_profile.png">
+
+  <meta name="theme-color" content="#00c9a7">
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Kaung Htut Paing",
+      "url": "https://kaunghtutpaing.com/",
+      "image": "https://kaunghtutpaing.com/image/khp_profile.png",
+      "jobTitle": "Full Stack Web Developer",
+      "knowsAbout": ["Web Development", "React", "JavaScript", "Laravel", "Flutter", "Mobile Application Development"],
+      "description": "Full Stack Web Developer in Myanmar building responsive websites and mobile apps with React, JavaScript, Laravel and Flutter.",
+      "sameAs": [
+        "https://github.com/Yohohoho6",
+        "https://www.linkedin.com/in/kaung-htut-paing-1033a2292",
+        "https://www.facebook.com/kaung.h.paing21"
+      ]
+    }
+  </script>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <style>
@@ -177,6 +217,23 @@
 
     .text-blue {
       color: #7595c9;
+    }
+
+    /* Preserve original heading sizes after semantic heading fixes (SEO) */
+    h3.h4-size {
+      font-size: 1.5rem;
+    }
+
+    h3.h5-size,
+    h4.h5-size {
+      font-size: 1.25rem;
+    }
+
+    p.skill-label {
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
     }
 
     .progress-bar {
@@ -629,34 +686,34 @@
       </div>
       <div class="row">
         <div class="col-md-6">
-          <h6>Flutter <span class="float-end">98%</span></h6>
+          <p class="skill-label">Flutter <span class="float-end">98%</span></p>
           <div class="progress mb-3">
             <div class="progress-bar bg-success" role="progressbar" data-width="98%"></div>
           </div>
-          <h6>React <span class="float-end">80%</span></h6>
+          <p class="skill-label">React <span class="float-end">80%</span></p>
           <div class="progress mb-3">
             <div class="progress-bar bg-info" role="progressbar" data-width="80%"></div>
           </div>
-          <h6>JavaScript <span class="float-end">75%</span></h6>
+          <p class="skill-label">JavaScript <span class="float-end">75%</span></p>
           <div class="progress mb-3">
             <div class="progress-bar bg-warning" role="progressbar" data-width="75%"></div>
           </div>
-          <h6>MySql <span class="float-end">70%</span></h6>
+          <p class="skill-label">MySql <span class="float-end">70%</span></p>
           <div class="progress mb-3">
             <div class="progress-bar bg-danger" role="progressbar" data-width="75%"></div>
           </div>
 
         </div>
         <div class="col-md-6">
-          <h6>Laravel <span class="float-end">75%</span></h6>
+          <p class="skill-label">Laravel <span class="float-end">75%</span></p>
           <div class="progress mb-3">
             <div class="progress-bar bg-danger" role="progressbar" data-width="75%"></div>
           </div>
-          <h6>Kotlin <span class="float-end">80%</span></h6>
+          <p class="skill-label">Kotlin <span class="float-end">80%</span></p>
           <div class="progress mb-3">
             <div class="progress-bar bg-primary" role="progressbar" data-width="80%"></div>
           </div>
-          <h6>Git <span class="float-end">75%</span></h6>
+          <p class="skill-label">Git <span class="float-end">75%</span></p>
           <div class="progress mb-3">
             <div class="progress-bar bg-secondary" role="progressbar" data-width="50%"></div>
           </div>
@@ -747,17 +804,18 @@
   <!-- Education & Experience Section -->
   <section class="section bg-white reveal delay-3" id="education-exp">
     <div class="container">
+      <h2 class="visually-hidden">Education &amp; Experience</h2>
       <div class="row">
         <!-- Left Column (Education) -->
         <div class="col-lg-6 mb-5 mb-lg-0">
-          <h4 class="fw-bold mb-4 text-blue">University Of Greenwich &amp; KMD College</h4>
+          <h3 class="fw-bold mb-4 text-blue h4-size">University Of Greenwich &amp; KMD College</h3>
 
           <div class="timeline">
             <!-- Item 1 -->
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h5 class="fw-bold">BSc (Hons) Computing <span class="text-muted">(2026 - Current)</span></h5>
+                <h4 class="fw-bold h5-size">BSc (Hons) Computing <span class="text-muted">(2026 - Current)</span></h4>
                 <p class="text-muted mb-2">Focusing on advanced computing disciplines including Enterprise Web
                   Development, Mobile Application Development, and Human-Computer Interaction (HCI). Gaining core
                   expertise in project management and system reporting, culminating in a comprehensive final-year
@@ -770,7 +828,7 @@
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h5 class="fw-bold">Level 5 Diploma In Computing <span class="text-muted">(2025 - 2026)</span></h5>
+                <h4 class="fw-bold h5-size">Level 5 Diploma In Computing <span class="text-muted">(2025 - 2026)</span></h4>
                 <p class="text-muted mb-2">Currently pursuing advanced studies in computing with distinction grades
                   across all subjects. Specializing in software development, database systems, and network security.
                   Actively participating in coding competitions and academic research projects.</p>
@@ -782,7 +840,7 @@
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h5 class="fw-bold">Level 4 Diploma In Computing <span class="text-muted">(2024-2025)</span></h5>
+                <h4 class="fw-bold h5-size">Level 4 Diploma In Computing <span class="text-muted">(2024-2025)</span></h4>
                 <p class="text-muted mb-2">Achieved outstanding results with 7 distinctions in Computer Networks,
                   Database, Designing And Developing a Website, Designing and Developing Object-Oriented Computer
                   Programs, Computer System, Office Solutions Development, Skills for Computing. Earned 1 merit in
@@ -796,7 +854,7 @@
             <div class="timeline-item">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h5 class="fw-bold">Level 3 Diploma In Computing <span class="text-muted">(2023-2024)</span></h5>
+                <h4 class="fw-bold h5-size">Level 3 Diploma In Computing <span class="text-muted">(2023-2024)</span></h4>
                 <p class="text-muted mb-2">Completed with perfect distinction grades in all 5 subjects: Introduction to
                   Computer Science, Culture Studies, Foundation Mathematics, Introduction To Programming and Study And
                   Communication Skills. Recognized for excellent problem-solving abilities and project work.</p>
@@ -808,14 +866,14 @@
 
         <!-- Right Column (Experience) -->
         <div class="col-lg-6">
-          <h4 class="fw-bold mb-4 text-blue">International House Yangon &amp; Other</h4>
+          <h3 class="fw-bold mb-4 text-blue h4-size">International House Yangon &amp; Other</h3>
 
           <div class="timeline">
             <!-- Item 1 -->
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h5 class="fw-bold">Advance - C1 <span class="text-muted">(2025 - May)</span></h5>
+                <h4 class="fw-bold h5-size">Advance - C1 <span class="text-muted">(2025 - May)</span></h4>
                 <p class="text-muted mb-2">Achieved top marks in advanced English proficiency with excellent performance
                   in academic writing, presentations, and critical analysis. Active participant in debates and
                   discussion forums. Completed all coursework with distinction.</p>
@@ -827,7 +885,7 @@
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h5 class="fw-bold">Upper Intermediate - B2 <span class="text-muted">(June - 2024 December)</span></h5>
+                <h4 class="fw-bold h5-size">Upper Intermediate - B2 <span class="text-muted">(June - 2024 December)</span></h4>
                 <p class="text-muted mb-2">Scored in the top 10% of the class with perfect attendance. Demonstrated
                   strong communication skills through group projects and presentations. Received special recognition for
                   vocabulary development.</p>
@@ -839,7 +897,7 @@
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h5 class="fw-bold">Intermediate - B1 <span class="text-muted">(January - 2025 June)</span></h5>
+                <h4 class="fw-bold h5-size">Intermediate - B1 <span class="text-muted">(January - 2025 June)</span></h4>
                 <p class="text-muted mb-2">Completed with high marks across all assessment criteria. Improved English
                   proficiency from pre-intermediate to intermediate level within 6 months. Active participant in
                   language immersion activities and cultural exchange programs.</p>
@@ -851,7 +909,7 @@
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h5 class="fw-bold">Fairway Technology <span class="text-muted">(2024-2025)</span></h5>
+                <h4 class="fw-bold h5-size">Fairway Technology <span class="text-muted">(2024-2025)</span></h4>
                 <p class="text-muted mb-2">Completed comprehensive training with perfect scores in all modules including
                   HTML5, CSS3, JavaScript, PHP, Laravel and MySQL. Built multiple projects including e-commerce sites
                   and content management systems. Received certification with distinction.</p>
@@ -874,7 +932,7 @@
           <div class="card">
             <img src="image/standing_desk.png" class="card-img-top" alt="Project 1">
             <div class="card-body">
-              <h5 class="card-title">E-commerce Website</h5>
+              <h3 class="card-title h5-size">E-commerce Website</h3>
               <p class="card-text">This online store is hand‑coded with pure HTML and CSS, ensuring clean semantics and
                 zero framework overhead.</p>
             </div>
@@ -884,7 +942,7 @@
           <div class="card">
             <img src="image/fitnessApp.png" class="card-img-top" alt="Project 2">
             <div class="card-body">
-              <h5 class="card-title">Fitness Tracker App</h5>
+              <h3 class="card-title h5-size">Fitness Tracker App</h3>
               <p class="card-text">The Android app is written in Kotlin for snappy performance and taps the device’s
                 geolocation APIs to tag each workout with GPS data.</p>
             </div>
@@ -894,7 +952,7 @@
           <div class="card">
             <img src="image/foodfusion.png" class="card-img-top" alt="Project 3">
             <div class="card-body">
-              <h5 class="card-title">Foodfusion Site</h5>
+              <h3 class="card-title h5-size">Foodfusion Site</h3>
               <p class="card-text">Built with the Bootstrap framework on the front end and vanilla PHP on the back end,
                 the site delivers a full‑stack recipe experience.(Including Admin pannel)</p>
             </div>
@@ -959,7 +1017,7 @@
             <div class="card-body p-4 p-lg-5 d-flex flex-column justify-content-between">
               <div class="contact-info text-center text-md-start">
                 <div class="mb-5">
-                  <h4 class="mb-4 text-blue">Direct Contact</h4>
+                  <h3 class="mb-4 text-blue h4-size">Direct Contact</h3>
                   <div class="d-flex align-items-center mb-2">
                     <div>
                       <p class="mb-0"><b class="text-secondary">Email - </b><a class="text-secondary"
@@ -985,7 +1043,7 @@
               </div>
 
               <div>
-                <h4 class="mb-4 text-blue">Availability</h4>
+                <h3 class="mb-4 text-blue h4-size">Availability</h3>
                 <p class="mb-2"><i class="bi bi-clock text-primary me-2"></i> Monday - Friday: 9AM - 5PM</p>
                 <p class="mb-0"><i class="bi bi-clock text-primary me-2"></i> Response time: Within 24 hours</p>
               </div>
