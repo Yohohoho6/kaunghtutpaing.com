@@ -215,6 +215,31 @@
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
     }
 
+    #portfolio {
+      padding: 60px 20px;
+    }
+
+    #portfolio .project-card {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      overflow: clip;
+      border-radius: 10px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    #portfolio .project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(20, 46, 70, 0.1);
+    }
+
+    #portfolio .project-card .card-img-top {
+      display: block;
+      inline-size: 100%;
+      block-size: auto;
+      aspect-ratio: 2580 / 1600;
+      object-fit: cover;
+    }
+
     .text-blue {
       color: #7595c9;
     }
@@ -632,7 +657,7 @@
         <!-- Image First on Mobile, Right on Desktop -->
         <div class="col-md-6 order-1 order-md-2 text-center mb-4 mb-md-0">
           <img src="image/khp_profile.png" alt="Kaung Htut Profile" class="rounded-circle mx-auto d-block hero-img"
-            width="300" height="300">
+            width="300" height="300" fetchpriority="high">
         </div>
         <!-- Text Second on Mobile, Left on Desktop -->
         <div class="col-md-6 order-2 order-md-1 text-start">
@@ -927,10 +952,25 @@
   <section class="section reveal delay-3" id="portfolio">
     <div class="container text-center">
       <h2>My Projects</h2>
-      <div class="row mt-5">
-        <div class="col-md-4 mb-4">
-          <div class="card">
-            <img src="image/standing_desk.png" class="card-img-top" alt="Project 1">
+      <div class="row g-4 mt-4">
+        <div class="col-md-6">
+          <div class="card project-card h-100">
+            <img src="image/talentlink.png" class="card-img-top"
+              alt="Talent Link Job Seeker App desktop and mobile screenshots" width="2580" height="1600"
+              loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title h5-size">Talent Link Job Seeker App</h3>
+              <p class="card-text">Built with Laravel 11, Bootstrap 5, Sass, and MySQL, this full&#8209;stack job portal
+                connects job seekers and verified companies with category filtering, application tracking, company job
+                management, and an admin dashboard.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card project-card h-100">
+            <img src="image/standing_desk.png" class="card-img-top"
+              alt="Standing Desk E-commerce Website desktop and mobile screenshots" width="2580" height="1600"
+              loading="lazy">
             <div class="card-body">
               <h3 class="card-title h5-size">E-commerce Website</h3>
               <p class="card-text">This online store is hand‑coded with pure HTML and CSS, ensuring clean semantics and
@@ -938,9 +978,10 @@
             </div>
           </div>
         </div>
-        <div class="col-md-4 mb-4">
-          <div class="card">
-            <img src="image/fitnessApp.png" class="card-img-top" alt="Project 2">
+        <div class="col-md-6">
+          <div class="card project-card h-100">
+            <img src="image/fitnessApp.png" class="card-img-top"
+              alt="GymSync Fitness Tracker Android app screenshots" width="2580" height="1600" loading="lazy">
             <div class="card-body">
               <h3 class="card-title h5-size">Fitness Tracker App</h3>
               <p class="card-text">The Android app is written in Kotlin for snappy performance and taps the device’s
@@ -948,9 +989,10 @@
             </div>
           </div>
         </div>
-        <div class="col-md-4 mb-4">
-          <div class="card">
-            <img src="image/foodfusion.png" class="card-img-top" alt="Project 3">
+        <div class="col-md-6">
+          <div class="card project-card h-100">
+            <img src="image/foodfusion.png" class="card-img-top"
+              alt="Foodfusion recipe website desktop and mobile screenshots" width="2580" height="1600" loading="lazy">
             <div class="card-body">
               <h3 class="card-title h5-size">Foodfusion Site</h3>
               <p class="card-text">Built with the Bootstrap framework on the front end and vanilla PHP on the back end,
@@ -1158,7 +1200,7 @@
             observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.2 });
+      }, { threshold: 0.05 });
 
       revealItems.forEach(item => revealObserver.observe(item));
       document.querySelector('.hero').classList.add('visible');
