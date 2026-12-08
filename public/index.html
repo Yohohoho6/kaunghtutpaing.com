@@ -220,16 +220,29 @@
     }
 
     #portfolio .project-card {
+      position: relative;
       display: grid;
       grid-template-rows: auto 1fr;
       overflow: clip;
       border-radius: 10px;
+      padding: 0;
+      text-align: center;
+      background-color: #fff;
+      cursor: pointer;
       transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
-    #portfolio .project-card:hover {
+    #portfolio .project-card:hover,
+    #portfolio .project-card:focus-visible {
       transform: translateY(-4px);
-      box-shadow: 0 12px 24px rgba(20, 46, 70, 0.1);
+      box-shadow: 0 12px 24px rgba(20, 46, 70, 0.12);
+      outline: 2px solid #00c9a7;
+      outline-offset: 2px;
+    }
+
+    #portfolio .project-thumb {
+      position: relative;
+      overflow: clip;
     }
 
     #portfolio .project-card .card-img-top {
@@ -238,6 +251,244 @@
       block-size: auto;
       aspect-ratio: 2580 / 1600;
       object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    #portfolio .project-card:hover .card-img-top {
+      transform: scale(1.02);
+    }
+
+    .project-gallery-badge {
+      position: absolute;
+      inset-block-end: 12px;
+      inset-inline-end: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.78);
+      color: #fff;
+      font-size: 0.78rem;
+      font-weight: 600;
+      backdrop-filter: blur(6px);
+      pointer-events: none;
+    }
+
+    .project-cta-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-block-start: 10px;
+      color: #00a68f;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    /* Native Project Gallery Modal Dialog */
+    dialog.project-gallery-dialog {
+      inline-size: min(1040px, 94vw);
+      max-block-size: 92dvh;
+      margin: auto;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      background: #0f172a;
+      color: #f8fafc;
+      box-shadow: 0 24px 64px rgba(2, 6, 23, 0.55);
+      overflow: auto;
+    }
+
+    dialog.project-gallery-dialog[open] {
+      display: flex;
+      flex-direction: column;
+    }
+
+    dialog.project-gallery-dialog:modal {
+      overscroll-behavior: contain;
+    }
+
+    dialog.project-gallery-dialog::backdrop {
+      background: rgba(2, 6, 23, 0.78);
+      backdrop-filter: blur(5px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    .gallery-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 22px;
+      border-block-end: 1px solid rgba(148, 163, 184, 0.18);
+    }
+
+    .gallery-header-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-inline-size: 0;
+    }
+
+    .gallery-title {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    .gallery-counter {
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(0, 201, 167, 0.18);
+      color: #5eead4;
+      font-size: 0.8rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .gallery-close-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      inline-size: 38px;
+      block-size: 38px;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 50%;
+      background: rgba(30, 41, 59, 0.85);
+      color: #f8fafc;
+      font-size: 1.1rem;
+      cursor: pointer;
+      flex: 0 0 auto;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .gallery-close-btn:hover,
+    .gallery-close-btn:focus-visible {
+      background: #00c9a7;
+      border-color: #00c9a7;
+      color: #0f172a;
+      outline: none;
+    }
+
+    .gallery-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 56px;
+      background: #020617;
+      min-block-size: 280px;
+    }
+
+    .gallery-stage img {
+      display: block;
+      max-inline-size: 100%;
+      max-block-size: 62dvh;
+      inline-size: auto;
+      block-size: auto;
+      border-radius: 10px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .gallery-nav-btn {
+      position: absolute;
+      inset-block-start: 50%;
+      transform: translateY(-50%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      inline-size: 42px;
+      block-size: 42px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      border-radius: 50%;
+      background: rgba(15, 23, 42, 0.88);
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .gallery-nav-btn:hover,
+    .gallery-nav-btn:focus-visible {
+      background: #00c9a7;
+      border-color: #00c9a7;
+      color: #0f172a;
+      outline: none;
+    }
+
+    .gallery-nav-prev {
+      inset-inline-start: 10px;
+    }
+
+    .gallery-nav-next {
+      inset-inline-end: 10px;
+    }
+
+    .gallery-footer {
+      padding: 16px 22px 20px;
+      border-block-start: 1px solid rgba(148, 163, 184, 0.16);
+    }
+
+    .gallery-caption {
+      margin: 0 0 14px;
+      color: #cbd5e1;
+      font-size: 0.94rem;
+      line-height: 1.5;
+    }
+
+    .gallery-thumbs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+
+    .gallery-thumb-btn {
+      padding: 2px;
+      border: 2px solid transparent;
+      border-radius: 8px;
+      background: transparent;
+      cursor: pointer;
+      overflow: clip;
+      opacity: 0.65;
+      transition: opacity 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .gallery-thumb-btn:hover {
+      opacity: 0.92;
+    }
+
+    .gallery-thumb-btn[aria-current="true"] {
+      border-color: #00c9a7;
+      opacity: 1;
+      transform: translateY(-2px);
+    }
+
+    .gallery-thumb-btn img {
+      display: block;
+      inline-size: 112px;
+      block-size: 70px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    @media (max-width: 576px) {
+      .gallery-stage {
+        padding: 14px 44px;
+      }
+
+      .gallery-nav-btn {
+        inline-size: 34px;
+        block-size: 34px;
+        font-size: 1rem;
+      }
+
+      .gallery-thumb-btn img {
+        inline-size: 84px;
+        block-size: 54px;
+      }
     }
 
     .text-blue {
@@ -694,7 +945,8 @@
       <p class="mt-3" style="max-width: 800px; margin: auto;">
         I'm Kaung Htut Paing, a <b>Mid-Level Web Developer</b> at <b>Asia Strategic Holding</b>, where I develop and
         maintain business websites, improve SEO and GEO, integrate Google Tag Manager, and build React applications.
-        Before this, I worked as a <b>Mobile App Developer</b> at <b>Myanmar Information Technology</b>, gaining hands-on
+        Before this, I worked as a <b>Mobile App Developer</b> at <b>Myanmar Information Technology</b>, gaining
+        hands-on
         experience with POS applications, Play Store publishing, Git workflows, and React projects. I'm also continuing
         my academic path with a <b>BSc (Hons) Computing</b> program from the <b>University of Greenwich</b> after
         completing NCC Computing diploma levels.
@@ -853,7 +1105,8 @@
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h4 class="fw-bold h5-size">Level 5 Diploma In Computing <span class="text-muted">(2025 - 2026)</span></h4>
+                <h4 class="fw-bold h5-size">Level 5 Diploma In Computing <span class="text-muted">(2025 - 2026)</span>
+                </h4>
                 <p class="text-muted mb-2">Currently pursuing advanced studies in computing with distinction grades
                   across all subjects. Specializing in software development, database systems, and network security.
                   Actively participating in coding competitions and academic research projects.</p>
@@ -865,7 +1118,8 @@
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h4 class="fw-bold h5-size">Level 4 Diploma In Computing <span class="text-muted">(2024-2025)</span></h4>
+                <h4 class="fw-bold h5-size">Level 4 Diploma In Computing <span class="text-muted">(2024-2025)</span>
+                </h4>
                 <p class="text-muted mb-2">Achieved outstanding results with 7 distinctions in Computer Networks,
                   Database, Designing And Developing a Website, Designing and Developing Object-Oriented Computer
                   Programs, Computer System, Office Solutions Development, Skills for Computing. Earned 1 merit in
@@ -879,7 +1133,8 @@
             <div class="timeline-item">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h4 class="fw-bold h5-size">Level 3 Diploma In Computing <span class="text-muted">(2023-2024)</span></h4>
+                <h4 class="fw-bold h5-size">Level 3 Diploma In Computing <span class="text-muted">(2023-2024)</span>
+                </h4>
                 <p class="text-muted mb-2">Completed with perfect distinction grades in all 5 subjects: Introduction to
                   Computer Science, Culture Studies, Foundation Mathematics, Introduction To Programming and Study And
                   Communication Skills. Recognized for excellent problem-solving abilities and project work.</p>
@@ -910,7 +1165,8 @@
             <div class="timeline-item mb-4">
               <div class="timeline-bullet"></div>
               <div class="timeline-content ps-4">
-                <h4 class="fw-bold h5-size">Upper Intermediate - B2 <span class="text-muted">(June - 2024 December)</span></h4>
+                <h4 class="fw-bold h5-size">Upper Intermediate - B2 <span class="text-muted">(June - 2024
+                    December)</span></h4>
                 <p class="text-muted mb-2">Scored in the top 10% of the class with perfect attendance. Demonstrated
                   strong communication skills through group projects and presentations. Received special recognition for
                   vocabulary development.</p>
@@ -952,57 +1208,140 @@
   <section class="section reveal delay-3" id="portfolio">
     <div class="container text-center">
       <h2>My Projects</h2>
+      <p class="text-muted mt-2 mb-0">Click any project to explore screenshots in full view.</p>
+
+      <!-- Featured Full-Stack Projects (2 columns) -->
       <div class="row g-4 mt-4">
         <div class="col-md-6">
-          <div class="card project-card h-100">
-            <img src="image/talentlink.png" class="card-img-top"
-              alt="Talent Link Job Seeker App desktop and mobile screenshots" width="2580" height="1600"
-              loading="lazy">
+          <button type="button" class="card project-card h-100 w-100" data-project="eventverse"
+            aria-label="Open EventVerse screenshot gallery (4 photos)">
+            <div class="project-thumb">
+              <img src="image/eventverse.png" class="card-img-top" <img src="image/projects/eventverse/cover.png"
+                class="card-img-top"
+                alt="EventVerse platform screenshots showing Organizer Analytics, Admin Events, and Flutter Mobile App"
+                width="2580" height="1600" loading="lazy">
+              <span class="project-gallery-badge"><i class="bi bi-images" aria-hidden="true"></i> 4 Photos</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title h5-size">EventVerse — Event &amp; Ticketing Ecosystem</h3>
+              <p class="card-text">An extensive full&#8209;stack platform built with Laravel 12, Tailwind CSS, MySQL,
+                and
+                a Flutter mobile app—featuring multi&#8209;role Admin, Organizer &amp; Staff portals, interactive seat
+                maps, QR check&#8209;in, ticket resale, loyalty cashback, analytics, and an AI chat assistant.</p>
+              <span class="project-cta-hint"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i> View 4
+                Screenshots</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="col-md-6">
+          <button type="button" class="card project-card h-100 w-100" data-project="talentlink"
+            aria-label="Open Talent Link Job Seeker App screenshot gallery (3 photos)">
+            <div class="project-thumb">
+              <img src="image/talentlink.png" class="card-img-top" <img src="image/projects/talentlink/cover.png"
+                class="card-img-top" alt="Talent Link Job Seeker App desktop and mobile screenshots" width="2580"
+                height="1600" loading="lazy">
+              <span class="project-gallery-badge"><i class="bi bi-images" aria-hidden="true"></i> 3 Photos</span>
+            </div>
             <div class="card-body">
               <h3 class="card-title h5-size">Talent Link Job Seeker App</h3>
               <p class="card-text">Built with Laravel 11, Bootstrap 5, Sass, and MySQL, this full&#8209;stack job portal
                 connects job seekers and verified companies with category filtering, application tracking, company job
                 management, and an admin dashboard.</p>
+              <span class="project-cta-hint"><i class="bi bi-arrows-fullscreen" aria-hidden="true"></i> View 3
+                Screenshots</span>
             </div>
-          </div>
+          </button>
         </div>
-        <div class="col-md-6">
-          <div class="card project-card h-100">
-            <img src="image/standing_desk.png" class="card-img-top"
-              alt="Standing Desk E-commerce Website desktop and mobile screenshots" width="2580" height="1600"
-              loading="lazy">
+      </div>
+
+      <!-- Additional Projects (3 columns) -->
+      <div class="row g-4 mt-1">
+        <div class="col-md-4">
+          <button type="button" class="card project-card h-100 w-100" data-project="ecommerce"
+            aria-label="Preview E-commerce Website screenshot">
+            <div class="project-thumb">
+              <img src="image/standing_desk.png" class="card-img-top" <img
+                src="image/projects/ecommerce/standing_desk.png" class="card-img-top"
+                alt="Standing Desk E-commerce Website desktop and mobile screenshots" width="2580" height="1600"
+                loading="lazy">
+              <span class="project-gallery-badge"><i class="bi bi-zoom-in" aria-hidden="true"></i> Preview</span>
+            </div>
             <div class="card-body">
               <h3 class="card-title h5-size">E-commerce Website</h3>
-              <p class="card-text">This online store is hand‑coded with pure HTML and CSS, ensuring clean semantics and
-                zero framework overhead.</p>
+              <p class="card-text">This online store is hand&#8209;coded with pure HTML and CSS, ensuring clean
+                semantics and zero framework overhead.</p>
             </div>
-          </div>
+          </button>
         </div>
-        <div class="col-md-6">
-          <div class="card project-card h-100">
-            <img src="image/fitnessApp.png" class="card-img-top"
-              alt="GymSync Fitness Tracker Android app screenshots" width="2580" height="1600" loading="lazy">
+        <div class="col-md-4">
+          <button type="button" class="card project-card h-100 w-100" data-project="fitness"
+            aria-label="Preview Fitness Tracker App screenshot">
+            <div class="project-thumb">
+              <img src="image/fitnessApp.png" class="card-img-top" <img
+                src="image/projects/fitness-tracker/fitnessApp.png" class="card-img-top"
+                alt="GymSync Fitness Tracker Android app screenshots" width="2580" height="1600" loading="lazy">
+              <span class="project-gallery-badge"><i class="bi bi-zoom-in" aria-hidden="true"></i> Preview</span>
+            </div>
             <div class="card-body">
               <h3 class="card-title h5-size">Fitness Tracker App</h3>
               <p class="card-text">The Android app is written in Kotlin for snappy performance and taps the device’s
                 geolocation APIs to tag each workout with GPS data.</p>
             </div>
-          </div>
+          </button>
         </div>
-        <div class="col-md-6">
-          <div class="card project-card h-100">
-            <img src="image/foodfusion.png" class="card-img-top"
-              alt="Foodfusion recipe website desktop and mobile screenshots" width="2580" height="1600" loading="lazy">
+        <div class="col-md-4">
+          <button type="button" class="card project-card h-100 w-100" data-project="foodfusion"
+            aria-label="Preview Foodfusion Site screenshot">
+            <div class="project-thumb">
+              <img src="image/foodfusion.png" class="card-img-top" <img src="image/projects/foodfusion/foodfusion.png"
+                class="card-img-top" alt="Foodfusion recipe website desktop and mobile screenshots" width="2580"
+                height="1600" loading="lazy">
+              <span class="project-gallery-badge"><i class="bi bi-zoom-in" aria-hidden="true"></i> Preview</span>
+            </div>
             <div class="card-body">
               <h3 class="card-title h5-size">Foodfusion Site</h3>
               <p class="card-text">Built with the Bootstrap framework on the front end and vanilla PHP on the back end,
-                the site delivers a full‑stack recipe experience.(Including Admin pannel)</p>
+                the site delivers a full&#8209;stack recipe experience.(Including Admin pannel)</p>
             </div>
-          </div>
+          </button>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- Project Gallery Modal Dialog -->
+  <dialog id="projectGalleryDialog" class="project-gallery-dialog" closedby="any" aria-labelledby="galleryTitle">
+    <div class="gallery-header">
+      <div class="gallery-header-meta">
+        <h1 id="galleryTitle" class="gallery-title">Project Gallery</h1>
+        <span id="galleryCounter" class="gallery-counter">1 / 3</span>
+        <span id="galleryCounter" class="gallery-counter">1 / 4</span>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="gallery-close-btn" aria-label="Close gallery" autofocus>
+          <i class="bi bi-x-lg" aria-hidden="true"></i>
+        </button>
+      </form>
+    </div>
+
+    <div class="gallery-stage">
+      <button type="button" id="galleryPrevBtn" class="gallery-nav-btn gallery-nav-prev"
+        aria-label="Previous screenshot">
+        <i class="bi bi-chevron-left" aria-hidden="true"></i>
+      </button>
+      <img id="galleryActiveImg" src="image/eventverse_analytics.png" alt="Project screenshot">
+      <img id="galleryActiveImg" src="image/projects/eventverse/mobile.png" alt="Project screenshot">
+      <button type="button" id="galleryNextBtn" class="gallery-nav-btn gallery-nav-next" aria-label="Next screenshot">
+        <i class="bi bi-chevron-right" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="gallery-footer">
+      <p id="galleryCaption" class="gallery-caption"></p>
+      <div id="galleryThumbs" class="gallery-thumbs" role="group" aria-label="Screenshot thumbnails"></div>
+    </div>
+  </dialog>
 
   <!-- Contact -->
   <section class="section bg-light reveal delay-2" id="contact">
@@ -1213,6 +1552,203 @@
           navbar.classList.remove('show');
         }
       });
+
+      // Project Gallery Modal Dialog
+      const projectGalleries = {
+        eventverse: {
+          title: 'EventVerse — Event & Ticketing Ecosystem',
+          images: [
+            {
+              src: 'image/eventverse_mobile.png',
+              src: 'image/projects/eventverse/mobile.png',
+              alt: 'EventVerse Flutter mobile app screens showing Home event discovery, interactive seat map booking, and VIP QR check-in ticket',
+              caption: 'Flutter Mobile App — Event discovery with loyalty points, interactive mobile seat selection across VIP/Silver/Normal tiers, and instant digital QR check-in passes.'
+            },
+            {
+              src: 'image/eventverse_analytics.png',
+              src: 'image/projects/eventverse/analytics.png',
+              alt: 'EventVerse Organizer Analytics Dashboard with revenue charts and seat category breakdown',
+              caption: 'Organizer Analytics Dashboard — Real-time ticket sales, revenue trends over time, check-in rate, attendee ratings, and seat tier breakdown.'
+            },
+            {
+              src: 'image/eventverse_events.png',
+              src: 'image/projects/eventverse/events.png',
+              alt: 'EventVerse Admin Events Management table with event posters and seat availability',
+              caption: 'Admin Events Management — Manage online & offline events, loyalty cashback rewards, live VIP/Silver/Normal seat counts, and publishing states.'
+            },
+            {
+              src: 'image/eventverse_seatmap.png',
+              src: 'image/projects/eventverse/seatmap.png',
+              alt: 'EventVerse Interactive Seat Map configuration with Available, Booked, Blocked, and Maintenance seats',
+              caption: 'Interactive Venue Seat Map — Visual grid generator supporting VIP, Silver, and Normal tiers with live Available, Booked, Blocked, and Maintenance states.'
+            }
+          ]
+        },
+        talentlink: {
+          title: 'Talent Link Job Seeker App',
+          images: [
+            {
+              src: 'image/talentlink_home.png',
+              src: 'image/projects/talentlink/home.png',
+              alt: 'Talent Link homepage hero with job search bar and popular search tags',
+              caption: 'Job Seeker Landing Page — Keyword and location search bar, popular role tags, and live category job statistics.'
+            },
+            {
+              src: 'image/talentlink_jobs.png',
+              src: 'image/projects/talentlink/jobs.png',
+              alt: 'Talent Link Find Jobs page with category filters and job cards',
+              caption: 'Job Discovery & Filtering — Interactive category filtering, company profiles, salary transparency, and one-click job applications.'
+            },
+            {
+              src: 'image/talentlink_admin.png',
+              src: 'image/projects/talentlink/admin.png',
+              alt: 'Talent Link Admin Dashboard showing platform statistics',
+              caption: 'Admin Dashboard — Centralized control panel tracking registered users, verified companies, active job posts, applications, and seeker feedback.'
+            }
+          ]
+        },
+        ecommerce: {
+          title: 'E-commerce Website',
+          images: [
+            {
+              src: 'image/standing_desk.png',
+              src: 'image/projects/ecommerce/standing_desk.png',
+              alt: 'Standing Desk E-commerce Website desktop and mobile views',
+              caption: 'Hand-coded responsive standing desk store built with pure HTML and CSS for clean semantics and fast loading.'
+            }
+          ]
+        },
+        fitness: {
+          title: 'Fitness Tracker App',
+          images: [
+            {
+              src: 'image/fitnessApp.png',
+              src: 'image/projects/fitness-tracker/fitnessApp.png',
+              alt: 'GymSync Kotlin Android Fitness Tracker app screens',
+              caption: 'GymSync Android app built in Kotlin with GPS workout tracking, activity logs, and clean mobile UI.'
+            }
+          ]
+        },
+        foodfusion: {
+          title: 'Foodfusion Site',
+          images: [
+            {
+              src: 'image/foodfusion.png',
+              src: 'image/projects/foodfusion/foodfusion.png',
+              alt: 'Foodfusion full-stack PHP recipe platform desktop and mobile views',
+              caption: 'Full-stack recipe sharing platform built with Bootstrap and vanilla PHP, complete with community cookbook and admin panel.'
+            }
+          ]
+        }
+      };
+
+      const galleryDialog = document.getElementById('projectGalleryDialog');
+      const galleryTitle = document.getElementById('galleryTitle');
+      const galleryCounter = document.getElementById('galleryCounter');
+      const galleryActiveImg = document.getElementById('galleryActiveImg');
+      const galleryCaption = document.getElementById('galleryCaption');
+      const galleryThumbs = document.getElementById('galleryThumbs');
+      const galleryPrevBtn = document.getElementById('galleryPrevBtn');
+      const galleryNextBtn = document.getElementById('galleryNextBtn');
+
+      let activeProject = null;
+      let activeIndex = 0;
+
+      function renderGallerySlide() {
+        if (!activeProject) return;
+        const { images } = activeProject;
+        const current = images[activeIndex];
+        galleryActiveImg.src = current.src;
+        galleryActiveImg.alt = current.alt;
+        galleryCaption.textContent = current.caption;
+        galleryCounter.textContent = `${activeIndex + 1} / ${images.length}`;
+        galleryCounter.hidden = images.length <= 1;
+        galleryPrevBtn.hidden = images.length <= 1;
+        galleryNextBtn.hidden = images.length <= 1;
+
+        galleryThumbs.querySelectorAll('.gallery-thumb-btn').forEach((btn, idx) => {
+          btn.setAttribute('aria-current', idx === activeIndex ? 'true' : 'false');
+        });
+      }
+
+      function openProjectGallery(projectKey) {
+        const project = projectGalleries[projectKey];
+        if (!project || !galleryDialog) return;
+        activeProject = project;
+        activeIndex = 0;
+        galleryTitle.textContent = project.title;
+
+        galleryThumbs.innerHTML = '';
+        if (project.images.length > 1) {
+          project.images.forEach((img, idx) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'gallery-thumb-btn';
+            btn.setAttribute('aria-label', `View screenshot ${idx + 1} of ${project.images.length}`);
+            const thumb = document.createElement('img');
+            thumb.src = img.src;
+            thumb.alt = img.alt;
+            btn.appendChild(thumb);
+            btn.addEventListener('click', () => {
+              activeIndex = idx;
+              renderGallerySlide();
+            });
+            galleryThumbs.appendChild(btn);
+          });
+        }
+        galleryThumbs.hidden = project.images.length <= 1;
+
+        renderGallerySlide();
+        galleryDialog.showModal();
+      }
+
+      document.querySelectorAll('.project-card[data-project]').forEach((card) => {
+        card.addEventListener('click', () => openProjectGallery(card.dataset.project));
+      });
+
+      galleryPrevBtn.addEventListener('click', () => {
+        if (!activeProject) return;
+        activeIndex = (activeIndex - 1 + activeProject.images.length) % activeProject.images.length;
+        renderGallerySlide();
+      });
+
+      galleryNextBtn.addEventListener('click', () => {
+        if (!activeProject) return;
+        activeIndex = (activeIndex + 1) % activeProject.images.length;
+        renderGallerySlide();
+      });
+
+      galleryDialog.addEventListener('keydown', (e) => {
+        if (!activeProject || activeProject.images.length <= 1) return;
+        if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          activeIndex = (activeIndex - 1 + activeProject.images.length) % activeProject.images.length;
+          renderGallerySlide();
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          activeIndex = (activeIndex + 1) % activeProject.images.length;
+          renderGallerySlide();
+        }
+      });
+
+      galleryDialog.addEventListener('close', () => {
+        galleryDialog.returnValue = '';
+      });
+
+      // Fallback light-dismiss for browsers without native closedby support (e.g., Safari)
+      if (!('closedBy' in HTMLDialogElement.prototype)) {
+        const outside = (e, dlg) => {
+          const r = dlg.getBoundingClientRect();
+          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+        };
+        let pressedOutside = false;
+        galleryDialog.addEventListener('pointerdown', (e) => {
+          pressedOutside = outside(e, galleryDialog);
+        });
+        galleryDialog.addEventListener('pointerup', (e) => {
+          if (pressedOutside && outside(e, galleryDialog)) galleryDialog.close();
+        });
+      }
     });
   </script>
 </body>
