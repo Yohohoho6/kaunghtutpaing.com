@@ -7,7 +7,7 @@
   <title>Kaung Htut Paing | Full Stack Web Developer Portfolio</title>
   <meta name="description"
     content="Kaung Htut Paing is a Full Stack Web Developer in Myanmar building responsive websites and mobile apps with React, JavaScript, Laravel and Flutter. View projects, experience and skills.">
-  <link rel="canonical" href="https://kaunghtutpaing.com/">
+  <link rel="canonical" href="https://kaunghtutpaing.web.app/">
 
   <!-- Open Graph / Social sharing -->
   <meta property="og:type" content="website">
@@ -15,15 +15,20 @@
   <meta property="og:title" content="Kaung Htut Paing | Full Stack Web Developer Portfolio">
   <meta property="og:description"
     content="Kaung Htut Paing - Full Stack Web Developer in Myanmar building responsive websites and mobile apps with React, JavaScript, Laravel and Flutter.">
-  <meta property="og:url" content="https://kaunghtutpaing.com/">
-  <meta property="og:image" content="https://kaunghtutpaing.com/image/khp_profile.png">
+  <meta property="og:url" content="https://kaunghtutpaing.web.app/">
+  <meta property="og:image" content="https://kaunghtutpaing.web.app/image/og-cover.png">
+  <meta property="og:image:secure_url" content="https://kaunghtutpaing.web.app/image/og-cover.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kaung Htut Paing — Full Stack Web Developer Portfolio">
 
   <!-- Twitter / X -->
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Kaung Htut Paing | Full Stack Web Developer Portfolio">
   <meta name="twitter:description"
     content="Kaung Htut Paing - Full Stack Web Developer in Myanmar building responsive websites and mobile apps with React, JavaScript, Laravel and Flutter.">
-  <meta name="twitter:image" content="https://kaunghtutpaing.com/image/khp_profile.png">
+  <meta name="twitter:image" content="https://kaunghtutpaing.web.app/image/og-cover.png">
 
   <meta name="theme-color" content="#00c9a7">
 
@@ -33,8 +38,8 @@
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Kaung Htut Paing",
-      "url": "https://kaunghtutpaing.com/",
-      "image": "https://kaunghtutpaing.com/image/khp_profile.png",
+      "url": "https://kaunghtutpaing.web.app/",
+      "image": "https://kaunghtutpaing.web.app/image/og-cover.png",
       "jobTitle": "Full Stack Web Developer",
       "knowsAbout": ["Web Development", "React", "JavaScript", "Laravel", "Flutter", "Mobile Application Development"],
       "description": "Full Stack Web Developer in Myanmar building responsive websites and mobile apps with React, JavaScript, Laravel and Flutter.",
@@ -874,6 +879,328 @@
         flex-direction: column;
       }
     }
+
+    /* GitHub Contributions Widget */
+    .gh-section {
+      background: #ffffff;
+    }
+
+    .gh-widget-shell {
+      max-inline-size: 980px;
+      margin-inline: auto;
+      padding: 24px;
+      border-radius: 16px;
+      background: #0d1117;
+      color: #e6edf3;
+      border: 1px solid #30363d;
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.14);
+      text-align: left;
+    }
+
+    .gh-widget-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-block-end: 16px;
+    }
+
+    .gh-total-heading {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #f0f6fc;
+    }
+
+    .gh-profile-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid #30363d;
+      background: #161b22;
+      color: #e6edf3;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .gh-profile-link:hover,
+    .gh-profile-link:focus-visible {
+      border-color: #00c9a7;
+      background: rgba(0, 201, 167, 0.14);
+      color: #5eead4;
+      outline: none;
+    }
+
+    .gh-widget-body {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+    }
+
+    .gh-calendar-box {
+      flex: 1 1 auto;
+      min-inline-size: 0;
+      padding: 16px 18px 14px;
+      border-radius: 10px;
+      border: 1px solid #30363d;
+      background: #0d1117;
+    }
+
+    .gh-calendar-scroll {
+      overflow-x: auto;
+      padding-block-end: 6px;
+      scrollbar-width: thin;
+      scrollbar-color: #30363d transparent;
+    }
+
+    .gh-calendar-inner {
+      position: relative;
+      display: inline-block;
+      min-inline-size: 100%;
+    }
+
+    .gh-months-row {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: 11px;
+      column-gap: 3px;
+      margin-inline-start: 34px;
+      margin-block-end: 6px;
+      block-size: 16px;
+      font-size: 11px;
+      line-height: 16px;
+      color: #8b949e;
+      user-select: none;
+    }
+
+    .gh-month-label {
+      grid-row: 1;
+      white-space: nowrap;
+      overflow: visible;
+    }
+
+    .gh-grid-wrap {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .gh-days-col {
+      display: grid;
+      grid-template-rows: repeat(7, 11px);
+      row-gap: 3px;
+      inline-size: 28px;
+      flex: 0 0 28px;
+      font-size: 10px;
+      line-height: 11px;
+      color: #8b949e;
+      user-select: none;
+    }
+
+    .gh-weeks-grid {
+      display: grid;
+      grid-auto-flow: column;
+      grid-template-rows: repeat(7, 11px);
+      grid-auto-columns: 11px;
+      gap: 3px;
+    }
+
+    .gh-cell {
+      inline-size: 11px;
+      block-size: 11px;
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      border-radius: 2.5px;
+      background: #161b22;
+      cursor: pointer;
+      transition: transform 0.12s ease, outline-color 0.12s ease;
+    }
+
+    .gh-cell:hover,
+    .gh-cell:focus-visible {
+      outline: 1.5px solid #5eead4;
+      outline-offset: 1px;
+      transform: scale(1.18);
+      z-index: 2;
+    }
+
+    .gh-cell[data-level="0"] {
+      background: #161b22;
+    }
+
+    .gh-cell[data-level="1"] {
+      background: #0e4429;
+    }
+
+    .gh-cell[data-level="2"] {
+      background: #006d32;
+    }
+
+    .gh-cell[data-level="3"] {
+      background: #26a641;
+    }
+
+    .gh-cell[data-level="4"] {
+      background: #39d353;
+    }
+
+    .gh-cell-empty {
+      inline-size: 11px;
+      block-size: 11px;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .gh-calendar-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-block-start: 10px;
+      padding-block-start: 8px;
+      border-block-start: 1px solid rgba(48, 54, 61, 0.55);
+      font-size: 0.78rem;
+      color: #8b949e;
+    }
+
+    .gh-day-status {
+      min-block-size: 1.2em;
+      color: #c9d1d9;
+    }
+
+    .gh-legend {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .gh-legend-swatch {
+      inline-size: 11px;
+      block-size: 11px;
+      border-radius: 2.5px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      display: inline-block;
+    }
+
+    .gh-years-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 0 0 92px;
+    }
+
+    .gh-year-btn {
+      inline-size: 100%;
+      padding: 7px 12px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      background: transparent;
+      color: #8b949e;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .gh-year-btn:hover,
+    .gh-year-btn:focus-visible {
+      background: #161b22;
+      color: #f0f6fc;
+      border-color: #30363d;
+      outline: none;
+    }
+
+    .gh-year-btn[aria-pressed="true"] {
+      background: #00c9a7;
+      color: #0d1117;
+      border-color: #00c9a7;
+    }
+
+    .gh-tooltip {
+      position: fixed;
+      inset-block-start: 0;
+      inset-inline-start: 0;
+      z-index: 1080;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: #1f2937;
+      color: #f8fafc;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      font-size: 0.76rem;
+      font-weight: 500;
+      white-space: nowrap;
+      pointer-events: none;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.38);
+      opacity: 0;
+      transform: translate(-50%, -100%);
+      transition: opacity 0.12s ease;
+    }
+
+    .gh-tooltip.visible {
+      opacity: 1;
+    }
+
+    .gh-fallback-img {
+      display: block;
+      inline-size: 100%;
+      max-inline-size: 760px;
+      block-size: auto;
+      margin-inline: auto;
+      border-radius: 8px;
+    }
+
+    .gh-loading-bar {
+      block-size: 112px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #161b22 25%, #21262d 50%, #161b22 75%);
+      background-size: 200% 100%;
+      animation: ghShimmer 1.4s infinite linear;
+    }
+
+    @keyframes ghShimmer {
+      0% {
+        background-position: 200% 0;
+      }
+
+      100% {
+        background-position: -200% 0;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .gh-widget-shell {
+        padding: 18px 14px;
+      }
+
+      .gh-widget-body {
+        flex-direction: column;
+      }
+
+      .gh-calendar-box {
+        inline-size: 100%;
+        padding: 14px 12px 12px;
+      }
+
+      .gh-years-nav {
+        flex: 0 0 auto;
+        flex-direction: row;
+        flex-wrap: wrap;
+        inline-size: 100%;
+      }
+
+      .gh-year-btn {
+        inline-size: auto;
+        padding: 6px 14px;
+        text-align: center;
+      }
+    }
   </style>
 </head>
 
@@ -997,6 +1324,51 @@
 
         </div>
       </div>
+  </section>
+
+  <!-- GitHub Contributions -->
+  <section class="section gh-section reveal delay-2" id="github">
+    <div class="container text-center">
+      <h2>GitHub Contributions</h2>
+      <p class="text-muted mt-2 mb-4">Live coding activity synced directly from my GitHub profile.</p>
+
+      <div class="gh-widget-shell" id="githubContributionWidget" data-username="Yohohoho6">
+        <div class="gh-widget-top">
+          <h3 class="gh-total-heading" id="ghTotalHeading" aria-live="polite">Loading contributions...</h3>
+          <a class="gh-profile-link" href="https://github.com/Yohohoho6" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-github" aria-hidden="true"></i>
+            <span>@Yohohoho6</span>
+          </a>
+        </div>
+
+        <div class="gh-widget-body">
+          <div class="gh-calendar-box">
+            <div class="gh-calendar-scroll" id="ghCalendarScroll">
+              <div class="gh-loading-bar" aria-label="Loading GitHub contribution calendar"></div>
+            </div>
+
+            <div class="gh-calendar-footer">
+              <span class="gh-day-status" id="ghDayStatus" aria-live="polite">Hover or tap a square to inspect daily activity</span>
+              <div class="gh-legend" aria-label="Contribution intensity legend">
+                <span>Less</span>
+                <span class="gh-legend-swatch" style="background:#161b22" aria-hidden="true"></span>
+                <span class="gh-legend-swatch" style="background:#0e4429" aria-hidden="true"></span>
+                <span class="gh-legend-swatch" style="background:#006d32" aria-hidden="true"></span>
+                <span class="gh-legend-swatch" style="background:#26a641" aria-hidden="true"></span>
+                <span class="gh-legend-swatch" style="background:#39d353" aria-hidden="true"></span>
+                <span>More</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gh-years-nav" id="ghYearsNav" role="group" aria-label="Filter GitHub contributions by year">
+            <button type="button" class="gh-year-btn" data-year="last" aria-pressed="true">Last Year</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="gh-tooltip" id="ghTooltip" role="tooltip" aria-hidden="true"></div>
+    </div>
   </section>
 
   <!-- Developer Timeline -->
@@ -1852,6 +2224,242 @@
           if (pressedOutside && outside(e, galleryDialog)) galleryDialog.close();
         });
       }
+
+      // Interactive GitHub Contributions Widget
+      (function initGitHubContributions() {
+        const widget = document.getElementById('githubContributionWidget');
+        if (!widget) return;
+
+        const username = widget.dataset.username || 'Yohohoho6';
+        const totalHeading = document.getElementById('ghTotalHeading');
+        const calendarScroll = document.getElementById('ghCalendarScroll');
+        const yearsNav = document.getElementById('ghYearsNav');
+        const dayStatus = document.getElementById('ghDayStatus');
+        const tooltip = document.getElementById('ghTooltip');
+
+        const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        const API_BASE = `https://github-contributions-api.jogruber.de/v4/${encodeURIComponent(username)}`;
+
+        let lastYearData = null;
+        let allYearsMap = {};
+        let allTotals = {};
+        let selectedYear = 'last';
+
+        function parseUtcDate(dateStr) {
+          const [y, m, d] = dateStr.split('-').map(Number);
+          return new Date(Date.UTC(y, m - 1, d));
+        }
+
+        function formatHumanDate(dateStr) {
+          const dt = parseUtcDate(dateStr);
+          return `${MONTHS[dt.getUTCMonth()]} ${dt.getUTCDate()}, ${dt.getUTCFullYear()}`;
+        }
+
+        function formatContributionText(count, dateStr) {
+          const label = count === 0
+            ? 'No contributions'
+            : `${count.toLocaleString()} contribution${count === 1 ? '' : 's'}`;
+          return `${label} on ${formatHumanDate(dateStr)}`;
+        }
+
+        function showTooltip(cell, text) {
+          dayStatus.textContent = text;
+          if (!tooltip) return;
+          const rect = cell.getBoundingClientRect();
+          tooltip.textContent = text;
+          tooltip.style.left = `${rect.left + rect.width / 2}px`;
+          tooltip.style.top = `${rect.top - 8}px`;
+          tooltip.classList.add('visible');
+          tooltip.setAttribute('aria-hidden', 'false');
+        }
+
+        function hideTooltip() {
+          if (!tooltip) return;
+          tooltip.classList.remove('visible');
+          tooltip.setAttribute('aria-hidden', 'true');
+        }
+
+        function renderCalendar(contributions, totalCount, yearKey) {
+          const countNum = Number(totalCount || 0).toLocaleString();
+          totalHeading.textContent = yearKey === 'last'
+            ? `${countNum} contributions in the last year`
+            : `${countNum} contributions in ${yearKey}`;
+
+          if (!contributions || !contributions.length) {
+            renderFallback();
+            return;
+          }
+
+          const firstDate = parseUtcDate(contributions[0].date);
+          const leadingBlanks = firstDate.getUTCDay();
+          const totalSlots = leadingBlanks + contributions.length;
+          const totalWeeks = Math.ceil(totalSlots / 7);
+
+          const inner = document.createElement('div');
+          inner.className = 'gh-calendar-inner';
+
+          // Month labels row aligned with week columns
+          const monthsRow = document.createElement('div');
+          monthsRow.className = 'gh-months-row';
+          monthsRow.style.gridTemplateColumns = `repeat(${totalWeeks}, 11px)`;
+
+          const monthMarkers = [];
+          let lastMonth = -1;
+          contributions.forEach((item, idx) => {
+            const dt = parseUtcDate(item.date);
+            const m = dt.getUTCMonth();
+            const weekCol = Math.floor((leadingBlanks + idx) / 7);
+            if (m !== lastMonth) {
+              if (!monthMarkers.length || weekCol - monthMarkers[monthMarkers.length - 1].weekCol >= 3) {
+                monthMarkers.push({ weekCol, label: MONTHS[m] });
+              } else if (monthMarkers.length === 1 && monthMarkers[0].weekCol === 0) {
+                monthMarkers[0] = { weekCol, label: MONTHS[m] };
+              }
+              lastMonth = m;
+            }
+          });
+
+          monthMarkers.forEach(({ weekCol, label }) => {
+            const span = document.createElement('span');
+            span.className = 'gh-month-label';
+            span.style.gridColumnStart = String(weekCol + 1);
+            span.textContent = label;
+            monthsRow.appendChild(span);
+          });
+
+          // Weekday labels + weeks grid
+          const gridWrap = document.createElement('div');
+          gridWrap.className = 'gh-grid-wrap';
+
+          const daysCol = document.createElement('div');
+          daysCol.className = 'gh-days-col';
+          daysCol.setAttribute('aria-hidden', 'true');
+          ['', 'Mon', '', 'Wed', '', 'Fri', ''].forEach((dayName) => {
+            const d = document.createElement('span');
+            d.textContent = dayName;
+            daysCol.appendChild(d);
+          });
+
+          const weeksGrid = document.createElement('div');
+          weeksGrid.className = 'gh-weeks-grid';
+          weeksGrid.setAttribute('role', 'grid');
+          weeksGrid.setAttribute('aria-label', `GitHub contributions for ${username}`);
+
+          for (let i = 0; i < leadingBlanks; i++) {
+            const blank = document.createElement('span');
+            blank.className = 'gh-cell-empty';
+            blank.setAttribute('aria-hidden', 'true');
+            weeksGrid.appendChild(blank);
+          }
+
+          contributions.forEach((item) => {
+            const cell = document.createElement('button');
+            cell.type = 'button';
+            cell.className = 'gh-cell';
+            const level = Math.max(0, Math.min(4, Number(item.level) || 0));
+            cell.dataset.level = String(level);
+            const label = formatContributionText(Number(item.count) || 0, item.date);
+            cell.setAttribute('aria-label', label);
+            cell.addEventListener('mouseenter', () => showTooltip(cell, label));
+            cell.addEventListener('mouseleave', hideTooltip);
+            cell.addEventListener('focus', () => showTooltip(cell, label));
+            cell.addEventListener('blur', hideTooltip);
+            cell.addEventListener('click', () => showTooltip(cell, label));
+            weeksGrid.appendChild(cell);
+          });
+
+          gridWrap.appendChild(daysCol);
+          gridWrap.appendChild(weeksGrid);
+          inner.appendChild(monthsRow);
+          inner.appendChild(gridWrap);
+
+          calendarScroll.innerHTML = '';
+          calendarScroll.appendChild(inner);
+          calendarScroll.scrollLeft = calendarScroll.scrollWidth;
+          dayStatus.textContent = 'Hover or tap a square to inspect daily activity';
+        }
+
+        function renderYearButtons(years) {
+          yearsNav.innerHTML = '';
+          const entries = [{ key: 'last', label: 'Last Year' }].concat(
+            years.map((yr) => ({ key: String(yr), label: String(yr) }))
+          );
+
+          entries.forEach(({ key, label }) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'gh-year-btn';
+            btn.dataset.year = key;
+            btn.textContent = label;
+            btn.setAttribute('aria-pressed', key === selectedYear ? 'true' : 'false');
+            btn.addEventListener('click', () => {
+              if (selectedYear === key) return;
+              selectedYear = key;
+              yearsNav.querySelectorAll('.gh-year-btn').forEach((b) => {
+                b.setAttribute('aria-pressed', b.dataset.year === selectedYear ? 'true' : 'false');
+              });
+              hideTooltip();
+              if (key === 'last' && lastYearData) {
+                renderCalendar(lastYearData.contributions, lastYearData.total?.lastYear, 'last');
+              } else if (allYearsMap[key]) {
+                renderCalendar(allYearsMap[key], allTotals[key], key);
+              }
+            });
+            yearsNav.appendChild(btn);
+          });
+        }
+
+        function renderFallback() {
+          totalHeading.textContent = `GitHub Activity — @${username}`;
+          calendarScroll.innerHTML = '';
+          const img = document.createElement('img');
+          img.src = `https://ghchart.rshah.org/26a641/${encodeURIComponent(username)}`;
+          img.alt = `GitHub contribution chart for ${username}`;
+          img.className = 'gh-fallback-img';
+          img.loading = 'lazy';
+          calendarScroll.appendChild(img);
+          yearsNav.hidden = true;
+          dayStatus.textContent = 'View full contribution history on GitHub';
+        }
+
+        window.addEventListener('scroll', hideTooltip, { passive: true });
+        calendarScroll.addEventListener('scroll', hideTooltip, { passive: true });
+
+        Promise.allSettled([
+          fetch(`${API_BASE}?y=last`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
+          fetch(`${API_BASE}?y=all`).then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+        ]).then(([lastRes, allRes]) => {
+          if (allRes.status === 'fulfilled' && allRes.value && Array.isArray(allRes.value.contributions)) {
+            allTotals = allRes.value.total || {};
+            allRes.value.contributions.forEach((item) => {
+              const yr = item.date.slice(0, 4);
+              if (!allYearsMap[yr]) allYearsMap[yr] = [];
+              allYearsMap[yr].push(item);
+            });
+          }
+
+          if (lastRes.status === 'fulfilled' && lastRes.value && Array.isArray(lastRes.value.contributions)) {
+            lastYearData = lastRes.value;
+          }
+
+          const availableYears = Object.keys(allTotals)
+            .filter((k) => /^\d{4}$/.test(k))
+            .map(Number)
+            .sort((a, b) => b - a)
+            .slice(0, 5);
+
+          if (lastYearData) {
+            renderYearButtons(availableYears);
+            renderCalendar(lastYearData.contributions, lastYearData.total?.lastYear, 'last');
+          } else if (availableYears.length) {
+            selectedYear = String(availableYears[0]);
+            renderYearButtons(availableYears);
+            renderCalendar(allYearsMap[selectedYear], allTotals[selectedYear], selectedYear);
+          } else {
+            renderFallback();
+          }
+        }).catch(renderFallback);
+      })();
     });
   </script>
 </body>
